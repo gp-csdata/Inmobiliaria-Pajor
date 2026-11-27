@@ -5,3 +5,33 @@ git push origin main
 
 git pull origin main --rebase
 git push origin main
+
+--*
+"super usina borrada"
+    {
+    "id": ,
+    "codigo": "02003",
+    "titulo": "Casa Super Usina",
+    "operacion": "Alquiler",
+    "tipo": "Casa",
+    "precio": "$ 720.000 mas impuestos",
+    "destacada":true,
+    "estado": "disponible",
+    "ubicacion": "Barrio Super Usina",
+    "dormitorios": 3,
+    "baños": 1,
+    "cocina_separada":true,
+    "espacio para auto":true,
+    "patio": true,
+    "escriturado":true,
+    "parrilla":true,
+    "laundry":true,
+    "apto credito":true,
+    "apto mascotas":true,
+    "apto vivienda":true,
+    "descripcion": "Casa de 3 dormitorios, baño, cocina, estar, comedor, lavadero y paso de auto.",
+    "imagenes": [
+      "img/prop003/00-logo.jpg"
+    ]
+  },
+

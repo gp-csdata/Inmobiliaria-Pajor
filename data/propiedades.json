@@ -91,28 +91,34 @@
     ]
   },
   {
-    "id": 3,
-    "codigo": "06003",
-    "titulo": "Casa Super Usina",
+    "id": 42,
+    "codigo": "06042",
+    "titulo": "Lote y gapones",
     "operacion": "Venta",
-    "tipo": "Casa",
-    "precio": "U$D 140.000",
+    "tipo": "Lote",
+    "precio": "U$D 600.000",
     "estado": "disponible",
-    "ubicacion": "Barrio Super Usina",
-    "dormitorios": 3,
-    "baños": 1,
-    "cocina_separada":true,
+    "ubicacion": "Av.Francia 378",
     "espacio para auto":true,
     "patio": true,
     "escriturado":true,
-    "parrilla":true,
-    "laundry":true,
-    "apto credito":true,
-    "apto mascotas":true,
     "apto vivienda":true,
-    "descripcion": "Casa de 3 dormitorios, baño, cocina, estar, comedor, lavadero y paso de auto.",
+    "apto inversion":true,
+    "apto comercial":true,
+    "apto cocheras":true,
+    "apto industrial":true,
+    "descripcion": "Amplio lote frente al Santuario por Av.Francia, con estructura para local comercial y galpones apta comercio o industria y dependencias",
     "imagenes": [
-      "img/prop003/00-logo.jpg"
+      "img/prop042/01.png",
+      "img/prop042/02.jpeg",
+      "img/prop042/03.jpeg",
+      "img/prop042/04.jpeg",
+      "img/prop042/05.jpeg",
+      "img/prop042/06.jpeg",
+      "img/prop042/07.jpeg",
+      "img/prop042/08.jpeg",
+      "img/prop042/09.png",
+      "img/prop042/10.png"
     ]
   },
   {
@@ -258,32 +264,6 @@
       "img/prop008/07-logo.jpg",
       "img/prop008/08-logo.jpg",
       "img/prop008/09-logo.jpg"
-    ]
-  },
-    {
-    "id": 9,
-    "codigo": "02003",
-    "titulo": "Casa Super Usina",
-    "operacion": "Alquiler",
-    "tipo": "Casa",
-    "precio": "$ 720.000 mas impuestos",
-    "destacada":true,
-    "estado": "disponible",
-    "ubicacion": "Barrio Super Usina",
-    "dormitorios": 3,
-    "baños": 1,
-    "cocina_separada":true,
-    "espacio para auto":true,
-    "patio": true,
-    "escriturado":true,
-    "parrilla":true,
-    "laundry":true,
-    "apto credito":true,
-    "apto mascotas":true,
-    "apto vivienda":true,
-    "descripcion": "Casa de 3 dormitorios, baño, cocina, estar, comedor, lavadero y paso de auto.",
-    "imagenes": [
-      "img/prop003/00-logo.jpg"
     ]
   },
   {
