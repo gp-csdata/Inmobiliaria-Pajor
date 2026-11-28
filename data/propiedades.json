@@ -727,6 +727,7 @@
     "operacion": "Venta",
     "tipo": "Casa",
     "precio": "Consultar",
+    "destacada":true,
     "estado": "disponible",
     "ubicacion": "Paraná 83",
     "dormitorios": 2,
